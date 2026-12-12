@@ -1,6 +1,6 @@
 # Adaptive Network Defense System (ANDS)
 
-> **P2M — Mastère Professionnel en Sécurité des Systèmes et Réseaux**  
+> **P2M**  
 > Université de Carthage — École Supérieure des Communications de Tunis (SUP'COM)
 
 ---
